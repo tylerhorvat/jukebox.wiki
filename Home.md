@@ -1,0 +1,3 @@
+Welcome to the jukebox wiki!
+
+This project was developed as a group project for CSC 335 Object Oriented Programming at the University of Arizona. My partner on this project was Hayden Monarch. The assignment was to develop a jukebox where users are given an account and could login and select up to three songs per day. Each song could be selected up to three times per day as well. In the second iteration of this project, administrator accounts were added where an administrator could add and remove users as well as select songs of their own. In the final iteration of this project, we added the capability to load the jukebox in the state that it was in when it was previously closed or start the jukebox in its initial state.
